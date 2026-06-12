@@ -136,11 +136,14 @@
 >
 > 🆓 COMO IR DE GRAÇA NOS PARQUES AQUÁTICOS DE ORLANDO
 > Se hospedando em um hotel da Disney, você ganha entrada GRÁTIS no Typhoon Lagoon ou Blizzard Beach no dia do check-in. Quase ninguém usa esse benefício: chega cedo, deixa as malas no hotel e vai direto pro parque aquático. É um dia de parque economizado no roteiro 🤫
+> ⚠️ Benefício válido no verão de 2026 — confirme na hora da reserva.
 >
 > 📈 POR QUE A NOTA DO WALT DISNEY STUDIOS VAI MUDAR
 > O parque está recebendo uma obra de 2 BILHÕES de euros pra renascer como "Disney Adventure World": novo lago com show noturno, área do Frozen e muito mais. O patinho feio de Paris está virando cisne — quem for daqui a pouco vai conhecer um parque completamente novo.
 >
-> 👀 E sobre o 10/10 pra XANGAI: eu sei que você esperava que o melhor fosse Orlando ou Tóquio. Vai lá e depois me conta se eu exagerei.
+> 👀 E sobre o 10/10 pra XANGAI: aqui em casa somos uma família que vai pelos BRINQUEDOS — a gente ama shows e personagens, mas o que faz nossos olhos brilharem são as atrações. E em Xangai a gente andou em TUDO sem fila: a TRON ia praticamente VAZIA, quantas vezes a gente quis 🤯
+>
+> O mais curioso? Os encontros com os personagens que a gente conhece também estavam vazios. Os chineses fazem fila é pros personagens DELES: a Judy e o Nick do Zootopia tinham mais de 2 HORAS de espera — eles vão muito pra tirar foto. Mas confesso: a interação lá é bem mais longa e diferenciada do que qualquer foto rápida de Orlando.
 >
 > ✈️ QUER VIAJAR MAIS PAGANDO MENOS?
 > A gente encontra as passagens baratas — você só faz as malas 🧳
