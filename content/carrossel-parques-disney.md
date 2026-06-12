@@ -149,7 +149,7 @@
 > 📈 POR QUE A NOTA DO WALT DISNEY STUDIOS VAI MUDAR
 > O parque está recebendo uma obra de 2 BILHÕES de euros pra renascer como "Disney Adventure World": novo lago com show noturno, área do Frozen e muito mais. O patinho feio de Paris está virando cisne — quem for daqui a pouco vai conhecer um parque completamente novo.
 >
-> 👀 E O 10/10 DE XANGAI? Aqui em casa somos uma família que vai pelos BRINQUEDOS — a gente ama shows e personagens, mas o que faz nossos olhos brilharem são as atrações. E em Xangai a gente andou em TUDO sem fila: a TRON ia praticamente VAZIA, quantas vezes a gente quis 🤯
+> 👀 E O 10/10 DE XANGAI? Aqui em casa somos uma família que vai pelos BRINQUEDOS — a gente ama shows e personagens, mas o que faz nossos olhos brilharem são as atrações. Fomos em MARÇO e andamos em TUDO sem fila: a TRON ia praticamente VAZIA, quantas vezes a gente quis 🤯
 >
 > O mais curioso? Os encontros com os personagens que a gente conhece também estavam vazios. Os chineses fazem fila é pros personagens DELES: a Judy e o Nick do Zootopia tinham mais de 2 HORAS de espera — eles vão muito pra tirar foto. Mas confesso: a interação lá é bem mais longa e diferenciada do que qualquer foto rápida de Orlando.
 >
