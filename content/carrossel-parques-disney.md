@@ -136,7 +136,7 @@
 
 > Gastei ANOS (e muito dinheiro 💸) pra poder fazer esse post.
 >
-> 👉 Me segue aqui no @vaiviajaroutravez pra não perder nenhuma dica de Disney e de viagem barata!
+> 👉 Se você não segue a nossa página, aproveita pra seguir agora: aqui compartilhamos dicas de viagens com duas crianças, uma de 6 e outra de 2 🧒👶
 >
 > 13 parques da Disney em 4 países — e sim, as notas são minhas. Pode discordar à vontade nos comentários que eu respondo todo mundo 👇
 >
